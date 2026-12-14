@@ -9,7 +9,7 @@
 - **Dato obtenido:** La Ley de Educación Nacional 26.206: define la educación secundaria como obligatoria, unidad pedagógica y organizativa, destinada a adolescentes y jóvenes que completaron el primario; fija sus fines y la estructura de dos ciclos.
 La derivación depende del tipo de situación y de la normativa provincial. Ante ausencias de docentes, situaciones graves, accidentes o hechos que requieran medidas especiales. La norma indica comunicar de inmediato al superior la ausencia del docente y cualquier situación grave que afecte a los estudiantes. El preceptor es un actor clave para garantizar la permanencia y el cuidado de los estudiantes, pero no reemplaza al docente, al tutor ni al equipo de orientación: acompaña, detecta, registra y deriva según el protocolo institucional y jurisdiccional.
 fuentes: https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/123542/norma.htm
-         https://www.boletinoficial.buenosaires.gob.ar/normativaba/norma/666299
+         https://abc.gob.ar/secretarias/sites/default/files/2026-01/GUI%C3%93N%20para%20PRECEPTORAS%20Y%20PRECEPTORES%20-%201ra%20CONVERSACI%C3%93N%20PRECEPTORAS_ES%20-%20mayo%20-%20junio%202025.pdf 
 
 ## Búsqueda 2
 - **Pregunta que hice:** ¿cuáles son los factores de riesgo y las principales señales de alerta del abandono escolar en estudiantes de 1° año de secundaria?
